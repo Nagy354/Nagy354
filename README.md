@@ -28,4 +28,4 @@ I'm Nagy (Elegan Basyaton Fiihudan), an IoT and embedded engineer from Depok, In
 - [Sportacus](https://nagy354.github.io/personal-workout/): a 9-week workout plan as a stamp card, works offline ([code](https://github.com/Nagy354/personal-workout))
 - [Pairwise Ranker](https://nagy354.github.io/pairwise-ranker/): ranks any list two items at a time ([code](https://github.com/Nagy354/pairwise-ranker))
 - [WiFi Watchdog](https://github.com/Nagy354/wifi-watchdog): restarts a dead USB Wi-Fi adapter by itself
- 
+- [PC Remote](https://github.com/Nagy354/pc-remote): shuts down my PC or puts it to sleep from my phone
